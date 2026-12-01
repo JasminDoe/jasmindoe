@@ -1,6 +1,6 @@
 # Hi, I'm Jasmin
 
-Data analyst in psychiatric epidemiology with a focus on longitudinal data and causal inference methods.
+Health data scientist in psychiatric epidemiology with a focus on longitudinal data and causal inference methods.
 
 ## Research Interests
 - Health Inequality
